@@ -1,13 +1,13 @@
 {
   "name": "garrett.mugshelf",
-  "version": "0.12.5",
+  "version": "0.13.0",
   "builds": [
     {
       "chipFamily": "ESP32",
       "ota": {
-        "md5": "c0f1adbfa9566ce2f814a45cc826ff73",
-        "path": "firmware-0.12.5.ota.bin",
-        "summary": "Mug shelf firmware 0.12.5"
+        "md5": "d70e29b95875635a544b0bd4d817babf",
+        "path": "firmware-0.13.0.ota.bin",
+        "summary": "Mug shelf firmware 0.13.0"
       }
     }
   ]
